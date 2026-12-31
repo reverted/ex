@@ -7,7 +7,7 @@ require (
 	github.com/golang/mock v1.6.0
 	github.com/lib/pq v1.12.3
 	github.com/onsi/ginkgo/v2 v2.40.4
-	github.com/onsi/gomega v1.47.5
+	github.com/onsi/gomega v1.47.6
 )
 
 require (
