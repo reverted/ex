@@ -6,8 +6,8 @@ require (
 	github.com/go-sql-driver/mysql v1.11.0
 	github.com/golang/mock v1.6.0
 	github.com/lib/pq v1.12.3
-	github.com/onsi/ginkgo/v2 v2.41.0
-	github.com/onsi/gomega v1.47.6
+	github.com/onsi/ginkgo/v2 v2.41.1
+	github.com/onsi/gomega v1.47.7
 )
 
 require (
